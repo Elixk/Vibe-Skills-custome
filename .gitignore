@@ -48,7 +48,9 @@ bundled/skills/timesfm-forecasting/examples/**/output/*.html
 node_modules/
 
 # Logs
-logs/
+logs/*
+!logs/tasks/
+!logs/tasks/*.md
 *.log
 !references/proof-bundles/linux-full-authoritative-candidate/**/*.log
 !bundled/skills/vibe/references/proof-bundles/linux-full-authoritative-candidate/**/*.log
@@ -57,3 +59,5 @@ logs/
 # Local env files
 .env
 .env.*
+# Vibe workspace sidecar
+.vibeskills/

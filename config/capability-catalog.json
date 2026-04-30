@@ -1,7 +1,7 @@
 {
   "version": "wave37-38-v2",
   "schema_version": 2,
-  "updated": "2026-03-17",
+  "updated": "2026-04-27",
   "catalog_purpose": "Preserve Deep Discovery capability-hit compatibility while upgrading the catalog into a governed capability ledger for productized capabilities, discovery corpora, and eval corpora without creating a second runtime surface.",
   "metadata_hardening": {
     "mode": "expanded",
@@ -1481,6 +1481,58 @@
         "outputs/governance/capability-catalog-gate.json",
         "references/capability-catalog.md"
       ]
+    },
+    {
+      "id": "prompt_assets_local",
+      "display_name": "本地提示词资产库",
+      "summary": "Represents repository-owned prompt asset storage, classification, and retrieval inside the canonical VCO surface.",
+      "catalog_kind": "productized_capability",
+      "task_allow": [
+        "planning",
+        "research",
+        "review"
+      ],
+      "keywords": [
+        "local prompt library",
+        "prompt assets",
+        "本地提示词库",
+        "提示词资产",
+        "提示词目录"
+      ],
+      "skills": [
+        "prompt-library",
+        "prompt-lookup"
+      ],
+      "problem_domains": [
+        "local prompt management",
+        "prompt classification",
+        "prompt reuse"
+      ],
+      "inputs": [
+        "prompt asset requests",
+        "prompt organization tasks"
+      ],
+      "outputs": [
+        "prompt catalog entries",
+        "prompt asset suggestions",
+        "organized local prompts"
+      ],
+      "applicable_planes": [
+        "capability",
+        "discovery"
+      ],
+      "upstream_sources": [
+        "native"
+      ],
+      "dedup_with": [
+        "prompt_docs"
+      ],
+      "materialization": {
+        "mode": "runtime_recommendation",
+        "canonical_owner": "config/pack-manifest.json",
+        "runtime_surface": "vco-native",
+        "promotion_stage": "soft"
+      }
     }
   ]
 }
